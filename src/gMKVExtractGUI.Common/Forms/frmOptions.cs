@@ -1,6 +1,7 @@
 ﻿using System;
 using System.Diagnostics;
 using System.Drawing;
+using System.Reflection;
 using System.Windows.Forms;
 using gMKVToolNix.Log;
 using gMKVToolNix.MkvExtract;
@@ -24,8 +25,9 @@ namespace gMKVToolNix.Forms
 Pressing the ""Add..."" button you will see the list with the available placeholders and select them.
 Pressing the ""Default"" button you will reset the output filename format to its default value.";
 
-        public frmOptions()
-        {
+        public frmOptions(Assembly executingAssembly)
+			: base(executingAssembly)
+		{
             try
             {
                 InitializeComponent();

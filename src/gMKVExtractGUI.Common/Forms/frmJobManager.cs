@@ -6,6 +6,7 @@ using System.Drawing;
 using System.IO;
 using System.Linq;
 using System.Media;
+using System.Reflection;
 using System.Text;
 using System.Threading;
 using System.Windows.Forms;
@@ -34,7 +35,8 @@ namespace gMKVToolNix
 
         private bool _AbortAll = false;
 
-        public frmJobManager(IFormMain argMainForm)
+        public frmJobManager(IFormMain argMainForm, Assembly executingAssembly)
+            : base(executingAssembly)
         {
             try
             {

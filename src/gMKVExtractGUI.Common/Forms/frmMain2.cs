@@ -6,6 +6,7 @@ using System.Drawing;
 using System.IO;
 using System.Linq;
 using System.Media;
+using System.Reflection;
 using System.Threading;
 using System.Threading.Tasks;
 using System.Windows.Forms;
@@ -52,7 +53,8 @@ namespace gMKVToolNix.Forms
 
         private List<string> _CmdArguments = new List<string>();
 
-        public frmMain2()
+        public frmMain2(Assembly executingAssembly)
+            : base(executingAssembly)
         {
             try
             {
@@ -1230,7 +1232,7 @@ Uncheck if you want to manually select an output directory for ALL extracted fil
                 {
                     if (_JobManagerForm == null)
                     {
-                        _JobManagerForm = new frmJobManager(this);
+                        _JobManagerForm = new frmJobManager(this, _ExecutingAssembly);
                     }
 
                     _JobManagerForm.Show();
@@ -1545,7 +1547,7 @@ Uncheck if you want to manually select an output directory for ALL extracted fil
             {
                 if (_LogForm == null)
                 {
-                    _LogForm = new frmLog();
+                    _LogForm = new frmLog(_ExecutingAssembly);
                 }
 
                 _LogForm.Show();
@@ -1566,7 +1568,7 @@ Uncheck if you want to manually select an output directory for ALL extracted fil
             {
                 if (_JobManagerForm == null)
                 {
-                    _JobManagerForm = new frmJobManager(this);
+                    _JobManagerForm = new frmJobManager(this, _ExecutingAssembly);
                 }
 
                 _JobManagerForm.Show();
@@ -2769,7 +2771,7 @@ Uncheck if you want to manually select an output directory for ALL extracted fil
         {
             try
             {
-                frmOptions optionsForm = new frmOptions();
+                frmOptions optionsForm = new frmOptions(_ExecutingAssembly);
 
                 if (optionsForm.ShowDialog() == DialogResult.OK)
                 {

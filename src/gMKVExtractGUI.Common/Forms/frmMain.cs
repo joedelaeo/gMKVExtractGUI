@@ -36,16 +36,18 @@ namespace gMKVToolNix
         private frmJobManager _JobManagerForm = null;
 
         private gMKVExtract _gMkvExtract = null;
-        private readonly gSettings _Settings = new gSettings(Path.GetDirectoryName(Assembly.GetExecutingAssembly().Location));
+        private readonly gSettings _Settings;
         private bool _FromConstructor = false;
         private readonly ToolTip _ToolTip = new ToolTip();
         private bool _JobMode = false;
         private bool _ExtractRunning = false;
 
-        public frmMain()
+        public frmMain(Assembly executingAssembly)
+            : base(executingAssembly)
         {
             try
             {
+                _Settings = new gSettings(GetCurrentDirectory());
                 _FromConstructor = true;
 
                 InitializeComponent();
@@ -54,7 +56,7 @@ namespace gMKVToolNix
                 Icon = Icon.ExtractAssociatedIcon(this.GetExecutingAssemblyLocation());
                 
                 // Set form title 
-                Text = String.Format("gMKVExtractGUI v{0} -- By Gpower2", Assembly.GetExecutingAssembly().GetName().Version);
+                Text = String.Format("gMKVExtractGUI v{0} -- By Gpower2", GetCurrentVersion());
                 
                 // Set tooltips
                 SetTooltips();
@@ -810,7 +812,7 @@ namespace gMKVToolNix
                 {
                     if (_JobManagerForm == null)
                     {
-                        _JobManagerForm = new frmJobManager(this);
+                        _JobManagerForm = new frmJobManager(this, _ExecutingAssembly);
                     }
                     _JobManagerForm.Show();
                     _JobManagerForm.AddJob(new gMKVJobInfo(job));
@@ -904,7 +906,7 @@ namespace gMKVToolNix
                 {
                     if (_JobManagerForm == null)
                     {
-                        _JobManagerForm = new frmJobManager(this);
+                        _JobManagerForm = new frmJobManager(this, _ExecutingAssembly);
                     }
                     _JobManagerForm.Show();
                     _JobManagerForm.Focus();
@@ -912,7 +914,7 @@ namespace gMKVToolNix
                 }
                 else
                 {
-                    if (_LogForm == null) { _LogForm = new frmLog(); }
+                    if (_LogForm == null) { _LogForm = new frmLog(_ExecutingAssembly); }
                     _LogForm.Show();
                     _LogForm.Focus();
                     _LogForm.Select();

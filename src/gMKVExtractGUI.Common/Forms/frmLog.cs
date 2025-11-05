@@ -15,8 +15,9 @@ namespace gMKVToolNix
     {
         private readonly gSettings _Settings = null;
 
-        public frmLog()
-        {
+        public frmLog(Assembly executingAssembly)
+			: base(executingAssembly)
+		{
             InitializeComponent();
             InitForm();
 
@@ -141,7 +142,7 @@ namespace gMKVToolNix
                 sfd.FileName = string.Format("[{0}][{1}][gMKVExtractGUI_v{2}].txt",
                     DateTime.Now.ToString("yyyy-MM-dd"),
                     DateTime.Now.ToString("HH-mm-ss"),
-                    Assembly.GetExecutingAssembly().GetName().Version);
+                    GetCurrentVersion());
                 if (sfd.ShowDialog() == DialogResult.OK) // ShowDialog returns OK, not Yes
                 {
                     using (StreamWriter sw = new StreamWriter(sfd.FileName, false, Encoding.UTF8))

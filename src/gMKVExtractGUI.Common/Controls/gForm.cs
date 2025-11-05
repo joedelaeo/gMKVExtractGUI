@@ -19,6 +19,8 @@ namespace gMKVToolNix
         protected const int WM_DPICHANGED = 0x02E0;
         protected const float DESIGN_TIME_DPI = 96F;
 
+        protected readonly Assembly _ExecutingAssembly;
+
         protected float oldDpi;
         protected float currentDpi;
 
@@ -41,8 +43,9 @@ namespace gMKVToolNix
             get { return this.Height - this.ClientSize.Height - 2 * BorderWidth; }
         }
 
-        public gForm() :base()
+        public gForm(Assembly executingAssembly) :base()
         {
+            _ExecutingAssembly = executingAssembly;
             this.DoubleBuffered = true;
             SetStyle(ControlStyles.OptimizedDoubleBuffer, true);
         }
@@ -182,7 +185,7 @@ namespace gMKVToolNix
         /// <returns></returns>
         protected string GetExecutingAssemblyLocation()
         {
-            return Assembly.GetExecutingAssembly().Location;
+            return _ExecutingAssembly.Location;
         }
 
         /// <summary>
@@ -191,7 +194,7 @@ namespace gMKVToolNix
         /// <returns></returns>
         protected string GetCurrentDirectory()
         {
-            return Path.GetDirectoryName(Assembly.GetExecutingAssembly().Location);
+            return Path.GetDirectoryName(_ExecutingAssembly.Location);
         }
 
         /// <summary>
@@ -200,7 +203,7 @@ namespace gMKVToolNix
         /// <returns></returns>
         protected Version GetCurrentVersion()
         {
-            return Assembly.GetExecutingAssembly().GetName().Version;
+            return _ExecutingAssembly.GetName().Version;
         }
 
         protected void ShowErrorMessage(string argMessage, bool dialogOnTop = false)

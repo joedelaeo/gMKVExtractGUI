@@ -63,7 +63,7 @@ namespace gMKVToolNix
             //}
             //Application.Run(new frmMain());
 
-            Application.Run(new frmMain2());
+            Application.Run(new frmMain2(Assembly.GetExecutingAssembly()));
         }
     }
 }
