@@ -43,11 +43,18 @@ namespace gMKVToolNix
             get { return this.Height - this.ClientSize.Height - 2 * BorderWidth; }
         }
 
-        public gForm(Assembly executingAssembly) :base()
+        // This parameterless constructor exists to help view it in designer mode in VS
+        private gForm()
+            : base()
         {
-            _ExecutingAssembly = executingAssembly;
             this.DoubleBuffered = true;
             SetStyle(ControlStyles.OptimizedDoubleBuffer, true);
+        }
+
+        public gForm(Assembly executingAssembly)
+            : this()
+        {
+            _ExecutingAssembly = executingAssembly;
         }
 
         protected void InitDPI()
