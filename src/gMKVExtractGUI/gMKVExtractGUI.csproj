@@ -6,8 +6,12 @@
     <Nullable>enable</Nullable>
     <UseWindowsForms>true</UseWindowsForms>
     <ImplicitUsings>enable</ImplicitUsings>
+    <ApplicationIcon>..\gMKVExtractGUI.Common\Images\gMkvExtractGuiIcon.ico</ApplicationIcon>
   </PropertyGroup>
   <ItemGroup>
     <ProjectReference Include="..\gMKVExtractGUI.Common\gMKVExtractGUI.Common.csproj" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="..\gMKVExtractGUI.Common\Images\gMkvExtractGuiIcon.ico" />
   </ItemGroup>
 </Project>
