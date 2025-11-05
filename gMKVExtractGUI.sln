@@ -3,7 +3,7 @@ Microsoft Visual Studio Solution File, Format Version 12.00
 # Visual Studio Version 17
 VisualStudioVersion = 17.14.36203.30
 MinimumVisualStudioVersion = 10.0.40219.1
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "gMKVExtractGUI", "src\gMKVExtractGUI\gMKVExtractGUI.csproj", "{20EBEFF3-C838-4239-A236-EC055BF51398}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "gMKVExtractGUI.NetFramework", "src\gMKVExtractGUI.NetFramework\gMKVExtractGUI.NetFramework.csproj", "{20EBEFF3-C838-4239-A236-EC055BF51398}"
 	ProjectSection(ProjectDependencies) = postProject
 		{72226DB4-B68B-45C0-96CD-AB8D853B36E1} = {72226DB4-B68B-45C0-96CD-AB8D853B36E1}
 	EndProjectSection
