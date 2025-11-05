@@ -6,7 +6,10 @@ using gMKVToolNix.Log;
 using gMKVToolNix.MkvInfo;
 using gMKVToolNix.MkvMerge;
 using gMKVToolNix.Segments;
+
+#if !OS_LINUX
 using Microsoft.Win32;
+#endif
 
 namespace gMKVToolNix
 {
@@ -94,12 +97,9 @@ namespace gMKVToolNix
         /// <returns></returns>
         public static string GetMKVToolnixPathViaRegistry()
         {
-            // Check if we are on Linux, so we don't have to check the registry
-            if (PlatformExtensions.IsOnLinux)
-            {
-                throw new Exception("Running on Linux...");
-            }
-
+#if OS_LINUX
+            throw new Exception("Running on Linux...");
+#else
             RegistryKey regMkvToolnix = null;
             string valuePath = "";
             bool subKeyFound = false;
@@ -234,6 +234,7 @@ namespace gMKVToolNix
 
             // Everything is A-OK! Return the valid Directory value! :)
             return Path.GetDirectoryName(valuePath);
+#endif
         }
 
         /// <summary>
