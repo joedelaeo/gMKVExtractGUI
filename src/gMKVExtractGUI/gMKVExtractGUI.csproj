@@ -35,7 +35,7 @@
     <Prefer32Bit>false</Prefer32Bit>
   </PropertyGroup>
   <PropertyGroup>
-    <ApplicationIcon>Images\gMkvExtractGuiIcon.ico</ApplicationIcon>
+    <ApplicationIcon>..\gMKVExtractGUI.Common\Images\gMkvExtractGuiIcon.ico</ApplicationIcon>
   </PropertyGroup>
   <PropertyGroup>
     <StartupObject>gMKVToolNix.Program</StartupObject>
@@ -72,99 +72,8 @@
     <Reference Include="System.Xml" />
   </ItemGroup>
   <ItemGroup>
-    <Compile Include="Controls\ControlExtensions.cs" />
-    <Compile Include="Controls\ExceptionExtensions.cs" />
-    <Compile Include="Controls\gComboBox.cs">
-      <SubType>Component</SubType>
-    </Compile>
-    <Compile Include="Controls\gDataGridView.cs">
-      <SubType>Component</SubType>
-    </Compile>
-    <Compile Include="Controls\gGroupBox.cs">
-      <SubType>Component</SubType>
-    </Compile>
-    <Compile Include="Controls\gListBox.cs">
-      <SubType>Component</SubType>
-    </Compile>
-    <Compile Include="Controls\gTableLayoutPanel.cs">
-      <SubType>Component</SubType>
-    </Compile>
-    <Compile Include="Controls\gTextBox.cs">
-      <SubType>Component</SubType>
-    </Compile>
-    <Compile Include="Controls\gTreeView.cs">
-      <SubType>Component</SubType>
-    </Compile>
-    <Compile Include="Forms\FormMkvExtractionMode.cs" />
-    <Compile Include="Forms\frmJobManager.cs">
-      <SubType>Form</SubType>
-    </Compile>
-    <Compile Include="Forms\frmJobManager.Designer.cs">
-      <DependentUpon>frmJobManager.cs</DependentUpon>
-    </Compile>
-    <Compile Include="Forms\frmLog.cs">
-      <SubType>Form</SubType>
-    </Compile>
-    <Compile Include="Forms\frmLog.Designer.cs">
-      <DependentUpon>frmLog.cs</DependentUpon>
-    </Compile>
-    <Compile Include="Forms\frmMain.cs">
-      <SubType>Form</SubType>
-    </Compile>
-    <Compile Include="Forms\frmMain.Designer.cs">
-      <DependentUpon>frmMain.cs</DependentUpon>
-    </Compile>
-    <Compile Include="Controls\gCheckedListBox.cs">
-      <SubType>Component</SubType>
-    </Compile>
-    <Compile Include="Controls\gForm.cs">
-      <SubType>Form</SubType>
-    </Compile>
-    <Compile Include="Forms\frmMain2.cs">
-      <SubType>Form</SubType>
-    </Compile>
-    <Compile Include="Forms\frmMain2.Designer.cs">
-      <DependentUpon>frmMain2.cs</DependentUpon>
-    </Compile>
-    <Compile Include="Forms\frmOptions.cs">
-      <SubType>Form</SubType>
-    </Compile>
-    <Compile Include="Forms\frmOptions.Designer.cs">
-      <DependentUpon>frmOptions.cs</DependentUpon>
-    </Compile>
-    <Compile Include="Forms\IFormMain.cs" />
-    <Compile Include="gSettings.cs" />
-    <Compile Include="Controls\gTaskbarProgress.cs" />
-    <Compile Include="Controls\gRichTextBox.cs">
-      <SubType>Component</SubType>
-    </Compile>
-    <Compile Include="Jobs\gMKVJob.cs" />
-    <Compile Include="Jobs\gMKVJobInfo.cs" />
-    <Compile Include="Jobs\JobState.cs" />
     <Compile Include="Program.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
-    <Compile Include="Theming\ThemeManager.cs" />
-    <Compile Include="WinAPI\NativeMethods.cs" />
-    <EmbeddedResource Include="Controls\gForm.resx">
-      <DependentUpon>gForm.cs</DependentUpon>
-    </EmbeddedResource>
-    <EmbeddedResource Include="Forms\frmJobManager.resx">
-      <DependentUpon>frmJobManager.cs</DependentUpon>
-    </EmbeddedResource>
-    <EmbeddedResource Include="Forms\frmLog.resx">
-      <DependentUpon>frmLog.cs</DependentUpon>
-    </EmbeddedResource>
-    <EmbeddedResource Include="Forms\frmMain.resx">
-      <DependentUpon>frmMain.cs</DependentUpon>
-    </EmbeddedResource>
-    <EmbeddedResource Include="Forms\frmMain2.resx">
-      <DependentUpon>frmMain2.cs</DependentUpon>
-      <SubType>Designer</SubType>
-    </EmbeddedResource>
-    <EmbeddedResource Include="Forms\frmOptions.resx">
-      <DependentUpon>frmOptions.cs</DependentUpon>
-      <SubType>Designer</SubType>
-    </EmbeddedResource>
     <EmbeddedResource Include="Properties\Resources.resx">
       <Generator>ResXFileCodeGenerator</Generator>
       <LastGenOutput>Resources.Designer.cs</LastGenOutput>
@@ -188,13 +97,17 @@
     </Compile>
   </ItemGroup>
   <ItemGroup>
+    <ProjectReference Include="..\gMKVExtractGUI.Common\gMKVExtractGUI.Common.csproj">
+      <Project>{72226DB4-B68B-45C0-96CD-AB8D853B36E1}</Project>
+      <Name>gMKVExtractGUI.Common</Name>
+    </ProjectReference>
     <ProjectReference Include="..\gMKVToolNix\gMKVToolNix.csproj">
       <Project>{82fc8fa8-50c0-44fa-8801-80050c0ed89f}</Project>
       <Name>gMKVToolNix</Name>
     </ProjectReference>
   </ItemGroup>
   <ItemGroup>
-    <Content Include="Images\gMkvExtractGuiIcon.ico" />
+    <Content Include="..\gMKVExtractGUI.Common\Images\gMkvExtractGuiIcon.ico" />
   </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
   <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 

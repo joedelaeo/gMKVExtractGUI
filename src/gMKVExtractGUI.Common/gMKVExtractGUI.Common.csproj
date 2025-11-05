@@ -1,0 +1,73 @@
+﻿<Project Sdk="Microsoft.NET.Sdk.WindowsDesktop">
+
+  <PropertyGroup>
+	  <TargetFrameworks>net48</TargetFrameworks>
+	  <UseWindowsForms>true</UseWindowsForms>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\gMKVToolNix\gMKVToolNix.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Content Include="Images\gMkvExtractGuiIcon.ico" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Compile Update="Controls\gCheckedListBox.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Update="Controls\gComboBox.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Update="Controls\gDataGridView.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Update="Controls\gForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Controls\gGroupBox.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Update="Controls\gListBox.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Update="Controls\gRichTextBox.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Update="Controls\gTableLayoutPanel.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Update="Controls\gTextBox.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Update="Controls\gTreeView.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Update="Forms\frmJobManager.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Forms\frmLog.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Forms\frmMain.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Forms\frmMain2.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Forms\frmOptions.cs">
+      <SubType>Form</SubType>
+    </Compile>
+  </ItemGroup>
+
+  <ItemGroup>
+    <EmbeddedResource Update="Forms\frmMain2.resx">
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Update="Forms\frmOptions.resx">
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+  </ItemGroup>
+
+</Project>
