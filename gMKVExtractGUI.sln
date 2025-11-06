@@ -1,13 +1,8 @@
 ﻿
 Microsoft Visual Studio Solution File, Format Version 12.00
-# Visual Studio Version 17
-VisualStudioVersion = 17.14.36203.30
+# Visual Studio Version 16
+VisualStudioVersion = 16.0.36602.28
 MinimumVisualStudioVersion = 10.0.40219.1
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "gMKVExtractGUI.NetFramework", "src\gMKVExtractGUI.NetFramework\gMKVExtractGUI.NetFramework.csproj", "{20EBEFF3-C838-4239-A236-EC055BF51398}"
-	ProjectSection(ProjectDependencies) = postProject
-		{72226DB4-B68B-45C0-96CD-AB8D853B36E1} = {72226DB4-B68B-45C0-96CD-AB8D853B36E1}
-	EndProjectSection
-EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "gMKVToolNix", "src\gMKVToolNix\gMKVToolNix.csproj", "{82FC8FA8-50C0-44FA-8801-80050C0ED89F}"
 EndProject
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "tests", "tests", "{02EA681E-C7D8-13C7-8484-4AC65E1B71E8}"
@@ -26,6 +21,13 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "gMKVExtractGUI.Common", "sr
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "gMKVExtractGUI", "src\gMKVExtractGUI\gMKVExtractGUI.csproj", "{5CF499F5-F5CD-4E3A-9AEE-D5BF4450417F}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "gMKVToolNix.Net40", "src\gMKVToolNix.Net40\gMKVToolNix.Net40.csproj", "{274D4B02-54C8-40FA-82EE-FF5A2ACE9935}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "gMKVExtractGUI.Net40", "src\gMKVExtractGUI.Net40\gMKVExtractGUI.Net40.csproj", "{98FC79DA-43A8-4748-9685-9059CCD7529D}"
+	ProjectSection(ProjectDependencies) = postProject
+		{274D4B02-54C8-40FA-82EE-FF5A2ACE9935} = {274D4B02-54C8-40FA-82EE-FF5A2ACE9935}
+	EndProjectSection
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -34,14 +36,6 @@ Global
 		Release|x86 = Release|x86
 	EndGlobalSection
 	GlobalSection(ProjectConfigurationPlatforms) = postSolution
-		{20EBEFF3-C838-4239-A236-EC055BF51398}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
-		{20EBEFF3-C838-4239-A236-EC055BF51398}.Debug|Any CPU.Build.0 = Debug|Any CPU
-		{20EBEFF3-C838-4239-A236-EC055BF51398}.Debug|x86.ActiveCfg = Debug|x86
-		{20EBEFF3-C838-4239-A236-EC055BF51398}.Debug|x86.Build.0 = Debug|x86
-		{20EBEFF3-C838-4239-A236-EC055BF51398}.Release|Any CPU.ActiveCfg = Release|Any CPU
-		{20EBEFF3-C838-4239-A236-EC055BF51398}.Release|Any CPU.Build.0 = Release|Any CPU
-		{20EBEFF3-C838-4239-A236-EC055BF51398}.Release|x86.ActiveCfg = Release|x86
-		{20EBEFF3-C838-4239-A236-EC055BF51398}.Release|x86.Build.0 = Release|x86
 		{82FC8FA8-50C0-44FA-8801-80050C0ED89F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
 		{82FC8FA8-50C0-44FA-8801-80050C0ED89F}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{82FC8FA8-50C0-44FA-8801-80050C0ED89F}.Debug|x86.ActiveCfg = Debug|x86
@@ -74,11 +68,30 @@ Global
 		{5CF499F5-F5CD-4E3A-9AEE-D5BF4450417F}.Release|Any CPU.Build.0 = Release|Any CPU
 		{5CF499F5-F5CD-4E3A-9AEE-D5BF4450417F}.Release|x86.ActiveCfg = Release|Any CPU
 		{5CF499F5-F5CD-4E3A-9AEE-D5BF4450417F}.Release|x86.Build.0 = Release|Any CPU
+		{274D4B02-54C8-40FA-82EE-FF5A2ACE9935}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{274D4B02-54C8-40FA-82EE-FF5A2ACE9935}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{274D4B02-54C8-40FA-82EE-FF5A2ACE9935}.Debug|x86.ActiveCfg = Debug|x86
+		{274D4B02-54C8-40FA-82EE-FF5A2ACE9935}.Debug|x86.Build.0 = Debug|x86
+		{274D4B02-54C8-40FA-82EE-FF5A2ACE9935}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{274D4B02-54C8-40FA-82EE-FF5A2ACE9935}.Release|Any CPU.Build.0 = Release|Any CPU
+		{274D4B02-54C8-40FA-82EE-FF5A2ACE9935}.Release|x86.ActiveCfg = Release|x86
+		{274D4B02-54C8-40FA-82EE-FF5A2ACE9935}.Release|x86.Build.0 = Release|x86
+		{98FC79DA-43A8-4748-9685-9059CCD7529D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{98FC79DA-43A8-4748-9685-9059CCD7529D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{98FC79DA-43A8-4748-9685-9059CCD7529D}.Debug|x86.ActiveCfg = Debug|x86
+		{98FC79DA-43A8-4748-9685-9059CCD7529D}.Debug|x86.Build.0 = Debug|x86
+		{98FC79DA-43A8-4748-9685-9059CCD7529D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{98FC79DA-43A8-4748-9685-9059CCD7529D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{98FC79DA-43A8-4748-9685-9059CCD7529D}.Release|x86.ActiveCfg = Release|x86
+		{98FC79DA-43A8-4748-9685-9059CCD7529D}.Release|x86.Build.0 = Release|x86
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
 	EndGlobalSection
 	GlobalSection(NestedProjects) = preSolution
 		{F6B51E91-8B20-47AD-B161-D7789D46E0A9} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {AA3CEA1C-F0F4-4205-84A5-F5D195468296}
 	EndGlobalSection
 EndGlobal

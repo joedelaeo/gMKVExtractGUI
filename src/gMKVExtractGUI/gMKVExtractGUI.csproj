@@ -7,11 +7,13 @@
     <UseWindowsForms>true</UseWindowsForms>
     <ImplicitUsings>enable</ImplicitUsings>
     <ApplicationIcon>..\gMKVExtractGUI.Common\Images\gMkvExtractGuiIcon.ico</ApplicationIcon>
+    <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
   </PropertyGroup>
   <ItemGroup>
     <ProjectReference Include="..\gMKVExtractGUI.Common\gMKVExtractGUI.Common.csproj" />
   </ItemGroup>
   <ItemGroup>
     <Content Include="..\gMKVExtractGUI.Common\Images\gMkvExtractGuiIcon.ico" />
+    <Compile Include="..\gMKVExtractGUI.Common\Properties\AssemblyInfo.cs" Link="Properties\AssemblyInfo.cs" />
   </ItemGroup>
 </Project>

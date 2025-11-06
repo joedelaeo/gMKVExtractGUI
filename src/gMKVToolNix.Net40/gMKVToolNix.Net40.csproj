@@ -1,0 +1,114 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{274D4B02-54C8-40FA-82EE-FF5A2ACE9935}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>gMKVToolNix</RootNamespace>
+    <AssemblyName>gMKVToolNix</AssemblyName>
+    <TargetFrameworkVersion>v4.0</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <TargetFrameworkProfile />
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Debug|x86'">
+    <DebugSymbols>true</DebugSymbols>
+    <OutputPath>bin\x86\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <DebugType>full</DebugType>
+    <PlatformTarget>x86</PlatformTarget>
+    <ErrorReport>prompt</ErrorReport>
+    <CodeAnalysisRuleSet>MinimumRecommendedRules.ruleset</CodeAnalysisRuleSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Release|x86'">
+    <OutputPath>bin\x86\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <Optimize>true</Optimize>
+    <DebugType>pdbonly</DebugType>
+    <PlatformTarget>x86</PlatformTarget>
+    <ErrorReport>prompt</ErrorReport>
+    <CodeAnalysisRuleSet>MinimumRecommendedRules.ruleset</CodeAnalysisRuleSet>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Newtonsoft.Json, Version=13.0.0.0, Culture=neutral, PublicKeyToken=30ad4fe6b2a6aeed, processorArchitecture=MSIL">
+      <HintPath>..\..\packages\Newtonsoft.Json.13.0.3\lib\net40\Newtonsoft.Json.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="..\gMKVToolNix\Chapters\matroskachapters.cs">
+      <DependentUpon>matroskachapters.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="..\gMKVToolNix\CueSheet\Cue.cs" />
+    <Compile Include="..\gMKVToolNix\CueSheet\CueTrack.cs" />
+    <Compile Include="..\gMKVToolNix\FileExtensions.cs" />
+    <Compile Include="..\gMKVToolNix\gMKVVersionParser.cs" />
+    <Compile Include="..\gMKVToolNix\MkvExtract\ChapterExtensions.cs" />
+    <Compile Include="..\gMKVToolNix\MkvExtract\CuesExtractionMode.cs" />
+    <Compile Include="..\gMKVToolNix\MkvExtract\gMKVExtractExtensions.cs" />
+    <Compile Include="..\gMKVToolNix\MkvExtract\TrackParameter.cs" />
+    <Compile Include="..\gMKVToolNix\MkvMerge\CodecPrivateDataExtensions.cs" />
+    <Compile Include="..\gMKVToolNix\OptionValue.cs" />
+    <Compile Include="..\gMKVToolNix\OptionValueExtensions.cs" />
+    <Compile Include="..\gMKVToolNix\PlatformExtensions.cs" />
+    <Compile Include="..\gMKVToolNix\ProcessExtensions.cs" />
+    <Compile Include="..\gMKVToolNix\ProcessStream.cs" />
+    <Compile Include="..\gMKVToolNix\Segments\MkvChapterTypes.cs" />
+    <Compile Include="..\gMKVToolNix\MkvExtract\MkvExtractGlobalOptions.cs" />
+    <Compile Include="..\gMKVToolNix\MkvExtract\MkvExtractModes.cs" />
+    <Compile Include="..\gMKVToolNix\MkvInfo\MkvInfoOptions.cs" />
+    <Compile Include="..\gMKVToolNix\MkvMerge\MkvMergeOptions.cs" />
+    <Compile Include="..\gMKVToolNix\Segments\MkvTrackType.cs" />
+    <Compile Include="..\gMKVToolNix\MkvExtract\TimecodesExtractionMode.cs" />
+    <Compile Include="..\gMKVToolNix\Segments\gMKVAttachment.cs" />
+    <Compile Include="..\gMKVToolNix\Segments\gMKVChapter.cs" />
+    <Compile Include="..\gMKVToolNix\MkvExtract\gMKVExtract.cs" />
+    <Compile Include="..\gMKVToolNix\MkvExtract\gMKVExtractFilenamePatterns.cs" />
+    <Compile Include="..\gMKVToolNix\MkvExtract\gMKVExtractSegmentsParameters.cs" />
+    <Compile Include="..\gMKVToolNix\MkvInfo\gMKVInfo.cs" />
+    <Compile Include="..\gMKVToolNix\Log\gMKVLogger.cs" />
+    <Compile Include="..\gMKVToolNix\MkvMerge\gMKVMerge.cs" />
+    <Compile Include="..\gMKVToolNix\Segments\gMKVSegment.cs" />
+    <Compile Include="..\gMKVToolNix\Segments\gMKVSegmentInfo.cs" />
+    <Compile Include="..\gMKVToolNix\Segments\gMKVTrack.cs" />
+    <Compile Include="..\gMKVToolNix\gMKVHelper.cs" />
+    <Compile Include="..\gMKVToolNix\gMKVVersion.cs" />
+    <Compile Include="..\gMKVToolNix\Properties\AssemblyInfo.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="..\gMKVToolNix\Chapters\matroskachapters.dtd" />
+    <None Include="..\gMKVToolNix\Chapters\matroskachapters.xsd">
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="packages.config" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>

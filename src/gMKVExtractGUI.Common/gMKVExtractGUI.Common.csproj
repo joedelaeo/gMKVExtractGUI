@@ -3,6 +3,7 @@
   <PropertyGroup>
 	  <TargetFrameworks>net48</TargetFrameworks>
 	  <UseWindowsForms>true</UseWindowsForms>
+    <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
   </PropertyGroup>
 
   <ItemGroup>
